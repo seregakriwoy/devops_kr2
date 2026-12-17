@@ -1,3 +1,4 @@
+#КР2: Шевалдышев
 import os
 import socket
 
